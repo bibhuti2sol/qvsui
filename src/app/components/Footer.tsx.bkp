@@ -1,0 +1,92 @@
+import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Instagram } from 'lucide-react';
+import logo from "../../assets/logo.png";
+
+export function Footer() {
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <footer className="bg-[#0A1930] text-white">
+      <div className="container mx-auto px-4 py-12">
+        <div className="grid md:grid-cols-4 gap-8 mb-8">
+          {/* Company Info */}
+          <div>
+            <img src={logo} alt="Quantum Vertex Solutions" className="h-12" />
+            <p className="text-gray-300 mb-4">
+              Transforming businesses through innovative IT solutions and cutting-edge technology.
+            </p>
+            <div className="flex gap-4">
+              <a href="https://www.linkedin.com/company/quantum-vertex-solutions/?viewAsMember=true" target="_blank" rel="noopener noreferrer" className="hover:text-[#3BA5D7] transition-colors">
+                <Linkedin size={20} />
+              </a>
+              <a href="#" className="hover:text-[#3BA5D7] transition-colors">
+                <Twitter size={20} />
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61586972631155" target="_blank" rel="noopener noreferrer" className="hover:text-[#3BA5D7] transition-colors">
+                <Facebook size={20} />
+              </a>
+              <a href="#" className="hover:text-[#3BA5D7] transition-colors">
+                <Instagram size={20} />
+              </a>
+            </div>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h4 className="text-lg mb-4">Quick Links</h4>
+            <ul className="space-y-2">
+              <li>
+                <a href="#home" className="text-gray-300 hover:text-[#3BA5D7] transition-colors">Home</a>
+              </li>
+              <li>
+                <a href="#about" className="text-gray-300 hover:text-[#3BA5D7] transition-colors">About Us</a>
+              </li>
+              <li>
+                <a href="#services" className="text-gray-300 hover:text-[#3BA5D7] transition-colors">Services</a>
+              </li>
+              <li>
+                <a href="#partners" className="text-gray-300 hover:text-[#3BA5D7] transition-colors">Partners</a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Services */}
+          <div>
+            <h4 className="text-lg mb-4">Services</h4>
+            <ul className="space-y-2 text-gray-300">
+              <li>Custom Software Development</li>
+              <li>Cloud Computing</li>
+              <li>Cybersecurity</li>
+              <li>Data Analytics</li>
+              <li>Mobile Development</li>
+              <li>AI & Machine Learning</li>
+            </ul>
+          </div>
+
+          {/* Contact Info */}
+          <div>
+            <h4 className="text-lg mb-4">Contact Us</h4>
+            <div className="space-y-3 text-gray-300">
+              <div className="flex items-start gap-2">
+                <MapPin size={18} className="flex-shrink-0 mt-1" />
+                <span>Quantum Vertex Solutions, Bengaluru, Karnataka, India</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Phone size={18} />
+                <span>+91 99860 07968</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Mail size={18} />
+                <span>support@qvs.co.in</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="border-t border-gray-700 pt-8 text-center text-gray-400">
+          <p>&copy; {currentYear} Quantum Vertex Solutions. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
